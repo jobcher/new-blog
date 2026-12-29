@@ -30,7 +30,7 @@
   <div class="content">
     {{- $img := trim (partial "thumb-src.html" .) " \n\r\t" -}}
     {{- with $img }}
-    <img class="hero" src="{{ . }}" alt="" loading="lazy" decoding="async">
+    <img class="hero" src="{{ . }}" alt="" loading="eager" fetchpriority="high" decoding="async">
     {{- end }}
     {{ .Content }}
   </div>
