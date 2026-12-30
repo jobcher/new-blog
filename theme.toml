@@ -37,3 +37,8 @@ homepage = "https://www.jobcher.com/"
   page = ["HTML"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
+
+# 皮肤选择：default（默认，当前外观）| newyear（元旦）| spring（过年新春）
+# Hugo 实际读取 config/_default/params.yaml 中的 skin。
+[params]
+  skin = "newyear"

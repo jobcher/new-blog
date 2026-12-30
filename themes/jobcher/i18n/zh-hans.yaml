@@ -42,6 +42,18 @@
   translation: 切换到黑夜
 - id: theme_to_light
   translation: 切换到白天
+- id: skin
+  translation: 皮肤
+- id: skin_default
+  translation: 默认
+- id: skin_newyear
+  translation: 元旦
+- id: skin_spring
+  translation: 过年新春
+- id: skin_banner_newyear
+  translation: 新年快乐 · Happy New Year
+- id: skin_banner_spring
+  translation: 新春快乐 · 恭喜发财
 - id: today
   translation: 今天
 - id: about

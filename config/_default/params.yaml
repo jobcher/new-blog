@@ -1,5 +1,9 @@
 description: 打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。
 
+# 站点默认皮肤：default（默认）| newyear（元旦）| spring（过年新春）
+# 访客仍可在页头自行切换，选择会保存在浏览器中。
+skin: newyear
+
 author:
   name: jobcher
   email: nb@nbtyfood.com

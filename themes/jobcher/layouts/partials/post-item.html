@@ -20,6 +20,8 @@
   {{- end -}}
 {{- end -}}
 <article class="post-item">
+  <span class="post-hang post-hang-newyear" aria-hidden="true"></span>
+  <span class="post-hang post-hang-spring" aria-hidden="true"><i></i></span>
   {{- with $img }}
   <a class="thumb" href="{{ $link }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt=""{{ if $eager }} loading="eager" fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }}></a>
   {{- end }}

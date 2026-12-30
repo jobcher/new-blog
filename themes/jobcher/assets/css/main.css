@@ -117,14 +117,18 @@ img { max-width: 100%; height: auto; }
   position: sticky;
   top: 0;
   z-index: 4;
+  margin: 0 0 1.75rem;
+  overflow: visible;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: .75rem 1rem;
-  margin: 0 0 1.75rem;
   padding: .85rem clamp(1.25rem, 3vw, 2.5rem);
-  background: var(--bg);
-  border-bottom: 1px solid var(--line);
 }
 
 .brand {
@@ -186,6 +190,7 @@ button,
 }
 
 .post-item {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;

@@ -16,6 +16,25 @@
     });
   }
 
+  var skinSelect = document.querySelector(".skin-select");
+  var skins = { default: 1, newyear: 1, spring: 1 };
+  function currentSkin() {
+    var skin = document.documentElement.getAttribute("data-skin");
+    return skins[skin] ? skin : "default";
+  }
+  function applySkin(skin) {
+    if (!skins[skin]) skin = "default";
+    document.documentElement.setAttribute("data-skin", skin);
+    try { localStorage.setItem("skin", skin); } catch (e) {}
+    if (skinSelect) skinSelect.value = skin;
+  }
+  if (skinSelect) {
+    skinSelect.value = currentSkin();
+    skinSelect.addEventListener("change", function () {
+      applySkin(skinSelect.value);
+    });
+  }
+
   var copyLabel = document.body.getAttribute("data-copy-label") || "Copy";
   var copiedLabel = document.body.getAttribute("data-copied-label") || "Copied";
   document.querySelectorAll(".content .highlight").forEach(function (block) {

@@ -42,6 +42,18 @@
   translation: Switch to dark
 - id: theme_to_light
   translation: Switch to light
+- id: skin
+  translation: Skin
+- id: skin_default
+  translation: Default
+- id: skin_newyear
+  translation: New Year
+- id: skin_spring
+  translation: Spring Festival
+- id: skin_banner_newyear
+  translation: Happy New Year
+- id: skin_banner_spring
+  translation: Happy Spring Festival
 - id: today
   translation: Today
 - id: about
